@@ -1,12 +1,22 @@
 {
   "source": "https://www.credly.com/users/abdul-wahid.cc040eba",
-  "updated_at": "2026-12-04T06:39:57.773128+00:00",
-  "count": 4,
+  "updated_at": "2026-12-05T14:58:10.194140+00:00",
+  "count": 6,
   "badges": [
+    {
+      "title": "Practical Application of Gen AI for Project Managers",
+      "image": "https://images.credly.com/images/0c4e1dd5-5d3c-4974-9720-e09af4302e5e/blob",
+      "link": "https://www.credly.com/badges/306ad589-728d-4078-95cc-e3e26b60df3f/public_url"
+    },
     {
       "title": "Generative AI Overview for Project Managers",
       "image": "https://images.credly.com/images/f5c094f4-e07c-44e0-b685-4ffd8980fd53/blob",
       "link": "https://www.credly.com/badges/3d432bc7-a37a-43af-8cb6-0664ffd0ad54/public_url"
+    },
+    {
+      "title": "AWS Knowledge: Amazon Q Developer Fundamentals - Training Badge",
+      "image": "https://images.credly.com/images/7c51f63c-14ef-4df9-a340-14938d05963a/blob",
+      "link": "https://www.credly.com/badges/6962e0b5-89c5-4bba-a8ba-533e5c3f0826/public_url"
     },
     {
       "title": "Deep Learning using TensorFlow",
